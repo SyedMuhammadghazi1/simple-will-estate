@@ -63,7 +63,7 @@
     "tsx": "^4.23.15",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.70.1",
-    "unpdf": "^1.8.1",
+    "unpdf": "^2.2.3",
     "vitest": "^5.0.2"
   }
 }
